@@ -6,17 +6,33 @@
 
 ---
 
+## Repository resources
+
+[Open the landing page](https://alexdibol.github.io/agentic_trading_systems/) · [Landing page source](docs/index.html)
+
+| Market | Paper (PDF) | Notebook | Google Colab |
+| --- | --- | --- | --- |
+| Equities | [Paper](papers/EQUITIES.pdf) | [Notebook](notebooks/EQUITIES.ipynb) | [Open in Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/EQUITIES.ipynb) |
+| Oil Futures | [Paper](papers/OIL.pdf) | [Notebook](notebooks/OIL.ipynb) | [Open in Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/OIL.ipynb) |
+| FX Carry | [Paper](papers/FX.pdf) | [Notebook](notebooks/FX.ipynb) | [Open in Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/FX.ipynb) |
+| Credit | [Paper](papers/CREDIT.pdf) | [Notebook](notebooks/CREDIT.ipynb) | [Open in Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/CREDIT.ipynb) |
+| Volatility | [Paper](papers/VOLATILITY.pdf) | [Notebook](notebooks/VOLATILITY.ipynb) | [Open in Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/VOLATILITY.ipynb) |
+
+Foundational readings: [Trading Surfaces](papers/SURFACES.pdf) · [Algorithmic Contracts](papers/CONTRACTS.pdf).
+
+---
+
 ## Overview
 
 **Agentic Algo Trading Systems** brings together five market studies of trading architectures that include one or more large language model (LLM) agents. The agents interpret validated evidence, challenge proposed actions or prepare reports within defined roles. Deterministic calculations, risk limits and human approval remain authoritative.
 
 The repository includes:
 
-1. Five academic papers  
+1. Seven papers: five market studies and two foundational papers  
 2. One consolidated handbook  
 3. Five corresponding Google Colab notebooks  
 
-The five papers cover:
+The five market studies cover:
 
 1. Equities  
 2. Oil Futures  
@@ -63,6 +79,8 @@ That shift, from learning isolated models to understanding governed trading arch
 ---
 
 ## The Handbook
+
+[Read the consolidated handbook (PDF)](handbook/HANDGOOK%20AGENTIC%20AGL%20SYSTEMS.pdf)
 
 The handbook consolidates the five capstone studies into a single guide.
 
@@ -225,7 +243,7 @@ The volatility architecture teaches that derivatives trading should not be gover
 
 ## Colab Notebooks
 
-Each paper is accompanied by a corresponding Google Colab notebook.
+Each of the five market studies is accompanied by a corresponding Google Colab notebook. The two foundational papers do not have separate notebooks in this repository.
 
 The notebooks translate the conceptual architectures into executable educational workflows. They allow the reader to move from theory to implementation by showing how a governed agentic trading system can be structured in code.
 
