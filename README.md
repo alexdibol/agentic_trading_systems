@@ -8,6 +8,12 @@
 
 ## Repository resources
 
+### Consolidated handbook
+
+**[READ THE HANDBOOK — PDF](https://github.com/alexdibol/agentic_trading_systems/blob/main/handbook/HANDGOOK%20AGENTIC%20AGL%20SYSTEMS.pdf)**
+
+### Papers and executable notebooks
+
 [Open the landing page](https://alexdibol.github.io/agentic_trading_systems/) · [Landing page source](docs/index.html)
 
 | Market | Paper (PDF) | Notebook | Google Colab |
@@ -80,7 +86,7 @@ That shift, from learning isolated models to understanding governed trading arch
 
 ## The Handbook
 
-[Read the consolidated handbook (PDF)](handbook/HANDGOOK%20AGENTIC%20AGL%20SYSTEMS.pdf)
+[Read the consolidated handbook (PDF)](https://github.com/alexdibol/agentic_trading_systems/blob/main/handbook/HANDGOOK%20AGENTIC%20AGL%20SYSTEMS.pdf)
 
 The handbook consolidates the five capstone studies into a single guide.
 
@@ -242,6 +248,12 @@ The volatility architecture teaches that derivatives trading should not be gover
 ---
 
 ## Colab Notebooks
+
+- **Equities:** [View notebook on GitHub](https://github.com/alexdibol/agentic_trading_systems/blob/main/notebooks/EQUITIES.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/EQUITIES.ipynb)
+- **Oil Futures:** [View notebook on GitHub](https://github.com/alexdibol/agentic_trading_systems/blob/main/notebooks/OIL.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/OIL.ipynb)
+- **FX Carry:** [View notebook on GitHub](https://github.com/alexdibol/agentic_trading_systems/blob/main/notebooks/FX.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/FX.ipynb)
+- **Credit:** [View notebook on GitHub](https://github.com/alexdibol/agentic_trading_systems/blob/main/notebooks/CREDIT.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/CREDIT.ipynb)
+- **Volatility:** [View notebook on GitHub](https://github.com/alexdibol/agentic_trading_systems/blob/main/notebooks/VOLATILITY.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/alexdibol/agentic_trading_systems/blob/main/notebooks/VOLATILITY.ipynb)
 
 Each of the five market studies is accompanied by a corresponding Google Colab notebook. The two foundational papers do not have separate notebooks in this repository.
 
