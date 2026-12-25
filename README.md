@@ -12,6 +12,10 @@
 
 **[READ THE HANDBOOK — PDF](https://github.com/alexdibol/agentic_trading_systems/blob/main/handbook/HANDGOOK%20AGENTIC%20AGL%20SYSTEMS.pdf)**
 
+### Audio class
+
+**[LISTEN TO THE AUDIO CLASS — Google Drive](https://drive.google.com/drive/folders/1Vl6TW7BlCO-a7tkVUfatQNeTVsTjKYo-?usp=sharing)**
+
 ### Papers and executable notebooks
 
 [Open the landing page](https://alexdibol.github.io/agentic_trading_systems/) · [Landing page source](docs/index.html)
